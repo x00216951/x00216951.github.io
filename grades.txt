@@ -1,0 +1,40 @@
+S1 "Computer Architecture" A1 
+S1 "Critical Skills Development" A1
+S1 "Business and Information Sys" A1
+S1 "Discrete Mathematics 1" A1
+S1 "Software Development 1" A1
+S1 "Visual Design & User Experience" A1
+S1 GPA 4.0
+S2 "Social Media Communications" A1
+S2 "Software Development 2" A1
+S2 "Statistics" A1
+S2 "Object Oriented System Analysis" A1
+S2 "Database Fundamentals" A1
+S2 "Operating Systems Fundamentals" A1
+S2 GPA 4.0
+S3 "Advanced Database Technologies" A1
+S3 "Discrete Mathematics 2" A1
+S3 "Network Fundamentals" A1
+S3 "Software Quality Assurance" B3
+S3 "Software Development 3" A1
+S3 "Client Side Web Development" A3
+S3 GPA 3.67
+S4 "Database Admin & Analysis" A2
+S4 "Routing & Switching Essentials" A1
+S4 "Management Science" A1
+S4 "Project" A2
+S4 "Software Development 4" A1
+S4 "Information Security" A1
+S4 GPA 3.8
+S5 "Operating Systems" A1
+S5 "AI: Theory to Practice" A2
+S5 "Digital Transformation" A1
+S5 "Server-side Web Development" B3
+S5 "Big Data Technologies" A1
+S5 GPA 3.7
+S6 "Mobile App Development" 17
+S6 "Applied Cybersecurity" 18.81
+S6 "Machine Learning" 15
+S6 "Smart and Sustainable Cities" 12.82
+S6 "Human Computer Interaction" 17
+S6 "Forecasting Methods" 13

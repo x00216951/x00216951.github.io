@@ -1,0 +1,112 @@
+/* 
+  bootstrap blue: #0d6efd
+  grey background for every second section: #f1f3f5
+*/
+
+#navbar-main .nav-link {
+    color: white;
+}
+#navbar-main .nav-link.active {
+    color: #0d6efd;
+}
+
+
+#navbar-main .nav-link:hover {
+    color: #0d6efd;
+}
+#language {
+    color: white;
+}
+
+
+section {
+    padding: 40px 0;
+    scroll-margin-top: 56px; 
+}
+section:nth-of-type(even) {
+    background-color: #f1f3f5;
+}
+.section-title {
+    color: #0d6efd;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.accent {
+    color: #0d6efd;
+}
+
+#hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.hero-photo {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 5px solid #0d6efd;
+}
+.social a {
+    font-size: 2rem;
+    color: #212529;
+}
+.social a:hover {
+    color: #0d6efd;
+}
+
+.facts {
+    border-left: 5px solid #0d6efd;
+}
+.facts li {
+    margin-bottom: 8px;
+}
+
+.edu-logo {
+    width: 60px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.job {
+    border-top: 5px solid #0d6efd;
+}
+.job-logo {
+    height: 50px;
+    max-width: 150px;
+    object-fit: contain;
+}
+
+
+.skill {
+    background-color: white;
+    color: #0d6efd;
+    border: 1px solid #0d6efd;
+    padding: 8px 12px;
+}
+
+.project {
+    box-shadow: 4px 4px 4px grey;
+    margin: 5px 10px 10px 5px;   
+}
+.side-project {
+    opacity: 0.6;
+}
+
+.hobby img {
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.contact-card i {
+    font-size: 2rem;
+}
+.contact-card a {
+    text-decoration: none;
+    word-break: break-word;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 1.5rem;
+}

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominik Zelger</title>
+    <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link href="css/style.css" rel="stylesheet"/>
+    <script crossorigin="anonymous" defer integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/app.js"></script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-main">
+
+    <!-- NAVIGATION -->
+    <nav id="navbar-main" class="navbar navbar-dark bg-dark fixed-top navbar-expand-lg">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-links">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-evenly" id="nav-links">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero"><i class="bi bi-house-fill"></i> Dominik</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about"><i class="bi bi-person-badge-fill"></i> <span data-language="nav.about">About Me</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education"><i class="bi bi-mortarboard-fill"></i> <span data-language="nav.education">Education</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#work"><i class="bi bi-briefcase-fill"></i> <span data-language="nav.work">Work Experience</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects"><i class="bi bi-kanban-fill"></i> <span data-language="nav.projects">Projects</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills"><i class="bi bi-code-slash"></i> <span data-language="nav.skills">Skills</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hobbies"><i class="bi bi-cup-hot-fill"></i> <span data-language="nav.hobbies">Hobbies</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact"><i class="bi bi-envelope-fill"></i> <span data-language="nav.contact">Contact Me</span></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="dropdown">
+                <button id="language" class="btn dropdown-toggle" data-bs-toggle="dropdown"><i class="bi bi-translate"></i> <span id="currentLang">EN</span></button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><button class="dropdown-item" data-lang="en">English</button></li>
+                    <li><button class="dropdown-item" data-lang="de">Deutsch</button></li>
+                    <li><button class="dropdown-item" data-lang="it">Italiano</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <img src="assets/hero/pfp.jpeg" alt="Photo of Dominik Zelger" class="hero-photo rounded-circle">
+                </div>
+                <div class="col-md-8 text-center text-md-start">
+                    <h1 class="fw-bold">Dominik Zelger</h1>
+                    <h2 class="h4 accent" data-language="hero.title">Computing Student at TU Dublin</h2>
+                    <p class="lead" data-language="hero.text">24, Italian, Software Developer in Training</p>
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start">
+                        <a href="assets/Dominik_Zelger_CV.pdf" class="btn btn-primary btn-lg" download>
+                            <i class="bi bi-download"></i> <span data-language="hero.cv">Download CV</span>
+                        </a>
+                        <div class="social ms-3">
+                            <a href="https://github.com/x00216951" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h3 class="section-title" data-language="about.title">About Me</h3>
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <p data-language="about.text">Born and raised in a small region named South Tyrol located in northern Italy.
+                        Always liked working with computers and for that reason attended a highschool with the opportunity to study IT.
+                        Later I decided to move to Ireland to further my studies in computing.</p>
+                    <p data-language="about.more">After my studies in Ireland I plan to move to a different country, to get to experience a new culture and complete a Master in Cyber Security.</p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card facts">
+                        <div class="card-body">
+                            <h5 class="card-title" data-language="about.facts">Quick Facts</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li><i class="bi bi-geo-alt-fill accent"></i> <span data-language="about.fact1">Lives in Dublin, Ireland</span></li>
+                                <li><i class="bi bi-flag-fill accent"></i> <span data-language="about.fact2">From Northern Italy</span></li>
+                                <li><i class="bi bi-translate accent"></i> <span data-language="about.fact4">German, Italian, English</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h3 class="section-title" data-language="edu.title">Education</h3>
+            <div class="accordion" id="eduAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#edu1">
+                            <img src="assets/education/TUDublin_Colour_RGB.svg" alt="TU Dublin logo" class="edu-logo">
+                            <span><strong>TU Dublin Tallaght</strong><br><small data-language="edu.tud.course">BSc Computing with Machine Learning and AI</small></span>
+                        </button>
+                    </h2>
+                    <div id="edu1" class="accordion-collapse collapse show" data-bs-parent="#eduAccordion">
+                        <div class="accordion-body">
+                            <p><i class="bi bi-calendar-fill accent"></i> <span data-language="edu.tud.dates">2023 - 2027</span></p>
+                            <p data-language="edu.tud.text">Computing degree that builds from programming fundamentals, databases and web development to a specialisation in Machine Learning and AI, getting to know different frameworks and theoretical backgrounds of models.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gradesTUD" data-language="edu.grades">
+                                Grades
+                            </button>
+                            <a href="https://www.tudublin.ie/study/undergraduate/courses/computing-with-machine-learning---ai-tu862/" class="btn btn-outline-primary" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i> <span data-language="edu.course">View Course</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#edu2">
+                            <img src="assets/education/novaims.png" alt="NOVA IMS logo" class="edu-logo">
+                            <span><strong>NOVA IMS, Lisbon</strong><br><small data-language="edu.nova.course">Data Science - Erasmus</small></span>
+                        </button>
+                    </h2>
+                    <div id="edu2" class="accordion-collapse collapse" data-bs-parent="#eduAccordion">
+                        <div class="accordion-body">
+                            <p><i class="bi bi-calendar-fill accent"></i> <span data-language="edu.nova.dates">Spring 2026</span></p>
+                            <p data-language="edu.nova.text">My Erasmus Semester Abroad in Lisbon, where I was able to connect with multiple different nationalities and cultures from all over europe. The modules I took spanned across Data Science, Software Development and Cybersecurity.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gradesNOVA" data-language="edu.grades">
+                                Grades
+                            </button>
+                            <a href="https://novaims.unl.pt/en/education/students/student-mobility-programs/erasmus/erasmus-incoming/" class="btn btn-outline-primary" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i> <span data-language="edu.course">View Course</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#edu3">
+                            <img src="assets/education/logo_max_valier.png" alt="TFO Max Valier logo" class="edu-logo me-3">
+                            <span><strong>TFO Max Valier</strong><br><small data-language="edu.tfo.course">Matura with focus on IT</small></span>
+                        </button>
+                    </h2>
+                    <div id="edu3" class="accordion-collapse collapse" data-bs-parent="#eduAccordion">
+                        <div class="accordion-body">
+                            <p><i class="bi bi-calendar-fill accent"></i> <span data-language="edu.tfo.dates">2016 - 2021</span></p>
+                            <p data-language="edu.tfo.text">German-language secondary school. The first two years covered general education across the sciences, followed by three years focused on computer science.</p>
+                            <a href="https://www.tfobz.it/de/didaktik/bildungsangebot/informatik/" class="btn btn-outline-primary" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i> <span data-language="edu.course">View Course</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="work">
+        <div class="container">
+            <h3 class="section-title" data-language="work.title">Work Experience</h3>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 job">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title"><img src="assets/work/lobis.jpeg" alt="Lobis Böden logo" class="job-logo"> Lobis Böden</h5>
+                            <h6 class="accent" data-language="work.lobis.role">IT Specialist</h6>
+                            <p class="mb-1"><i class="bi bi-calendar-fill accent"></i> <span data-language="work.lobis.date1">Part-Time: September 2023 - December 2025</span></p>
+                            <p class="mb-1"><i class="bi bi-calendar-fill accent"></i> <span data-language="work.lobis.date2">Full-Time: January 2022 - September 2023</span></p>
+                            <p class="mt-3 mb-1"><strong data-language="work.duties">Duties included:</strong></p>
+                            <ul>
+                                <li data-language="work.lobis.duty1">Provide software and hardware support</li>
+                                <li data-language="work.lobis.duty2">Help design ERP adjustments/addons</li>
+                                <li data-language="work.lobis.duty3">Acquire and setup new Hardware</li>
+                            </ul>
+                            <a href="https://www.lobis.biz" class="btn btn-outline-primary mt-auto" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i> <span data-language="work.website">Visit Website</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 job">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title"><img src="assets/work/winkler-und-sandrini.jpeg" alt="Winkler und Sandrini logo" class="job-logo"> Winkler und Sandrini</h5>
+                            <h6 class="accent" data-language="work.ws.role">Summer Internship Office</h6>
+                            <p class="mb-1"><i class="bi bi-calendar-fill accent"></i> <span data-language="work.ws.date">Full-Time: July 2019 - August 2019</span></p>
+                            <p class="mt-3 mb-1"><strong data-language="work.duties">Duties included:</strong></p>
+                            <ul>
+                                <li data-language="work.ws.duty1">Populate Excel Tables and create Network access point map</li>
+                                <li data-language="work.ws.duty2">Assist IT Admin</li>
+                            </ul>
+                            <a href="https://www.winkler-sandrini.it" class="btn btn-outline-primary mt-auto" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i> <span data-language="work.website">Visit Website</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 job">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title"><img src="assets/work/techno-alpin.png" alt="Techno Alpin logo" class="job-logo"> Techno Alpin</h5>
+                            <h6 class="accent" data-language="work.ta.role">Summer Internship Production</h6>
+                            <p class="mb-1"><i class="bi bi-calendar-fill accent"></i> <span data-language="work.ta.date">Full-Time: July 2018 - August 2018</span></p>
+                            <p class="mt-3 mb-1"><strong data-language="work.duties">Duties included:</strong></p>
+                            <ul>
+                                <li data-language="work.ta.duty1">Assembling of smaller valve parts</li>
+                                <li data-language="work.ta.duty2">Assembling of Snowcannon exterior</li>
+                            </ul>
+                            <a href="https://www.technoalpin.com" class="btn btn-outline-primary mt-auto" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i> <span data-language="work.website">Visit Website</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h3 class="section-title" data-language="proj.title">Projects</h3>
+            <div class="row align-items-center justify-content-evenly g-4">
+                <div class="col-lg-3 d-none d-lg-block side-project">
+                    <div id="carouselLeft" class="carousel slide project-carousel" data-bs-touch="false" data-bs-keyboard="false">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="card project">
+                                    <img src="assets/projects/tastify.png" class="card-img-top" alt="Tastify screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Tastify</h5>
+                                        <p class="text-muted mb-0">Erasmus</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/jackedupjerseys.png" class="card-img-top" alt="JackedUpJerseys screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">JackedUpJerseys</h5>
+                                        <p class="text-muted mb-0"><span data-language="proj.year">Year</span> 2</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/StagePass.png" class="card-img-top" alt="StagePass screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">StagePass</h5>
+                                        <p class="text-muted mb-0"><span data-language="proj.year">Year</span> 2</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/eventapp.png" class="card-img-top" alt="EventApp screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">EventApp</h5>
+                                        <p class="text-muted mb-0">Erasmus</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div id="carouselCenter" class="carousel slide project-carousel" data-bs-touch="false" data-bs-keyboard="false">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="card project">
+                                    <img src="assets/projects/jackedupjerseys.png" class="card-img-top" alt="JackedUpJerseys screenshot">
+                                    <div class="card-body">
+                                        <h4 class="card-title">JackedUpJerseys <small class="text-muted fs-6"><span data-language="proj.year">Year</span> 2</small></h4>
+                                        <p class="card-text" data-language="proj.jerseys">An online jersey shop built with Django. Browse the jerseys of your favourite football, basketball or baseball teams. Put them into the cart and complete the Stripe payment.</p>
+                                        <p><span class="badge bg-primary">Django</span> <span class="badge bg-primary">Python</span> <span class="badge bg-primary">HTML/CSS</span></p>
+                                        <a href="https://github.com/x00216951/CA2DominikAbelSports/" class="btn btn-outline-primary" target="_blank"><i class="bi bi-github text-primary"></i> <span data-language="proj.view" class="text-primary">View Project</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/StagePass.png" class="card-img-top" alt="StagePass screenshot">
+                                    <div class="card-body">
+                                        <h4 class="card-title">StagePass <small class="text-muted fs-6"><span data-language="proj.year">Year</span> 2</small></h4>
+                                        <p class="card-text" data-language="proj.musical">A website for booking musical tickets. The website featured a diverse catalogue where you could select your preferred timeslot and then book your seats. It included cart functionality with Stripe payment.</p>
+                                        <p><span class="badge bg-primary">Django</span> <span class="badge bg-primary">JavaScript</span></p>
+                                        <a href="https://github.com/x00216951/TheaterProject/" class="btn btn-outline-primary" target="_blank"><i class="bi bi-github text-primary"></i> <span data-language="proj.view" class="text-primary">View Project</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/eventapp.png" class="card-img-top object-fit-cover" alt="EventApp screenshot">
+                                    <div class="card-body">
+                                        <h4 class="card-title">EventApp <small class="text-muted fs-6">Erasmus</small></h4>
+                                        <p class="card-text" data-language="proj.event">An Android app where you were able to register as a user and then register for various events. Each of the events was able to have only a certain number of users. We needed to create a secondary UI for an Administrator, which was able to edit, create and delete events and participations.</p>
+                                        <p><span class="badge bg-primary">Android Studio</span> <span class="badge bg-primary">Firebase</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/tastify.png" class="card-img-top" alt="Tastify screenshot">
+                                    <div class="card-body">
+                                        <h4 class="card-title">Tastify <small class="text-muted fs-6">Erasmus</small></h4>
+                                        <p class="card-text" data-language="proj.tastify">A recipe/fridge scanner app mockup designed in Figma for mobile, plus a recipe website also designed in Figma. For this project we had to draw up the whole pipeline of design, starting with sketches, storyboards, customer interviews and ending with a prototype and usability testing videos.</p>
+                                        <p><span class="badge bg-primary">Figma</span> <span class="badge bg-primary">ScreenRecorder</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 d-none d-lg-block side-project">
+                    <div id="carouselRight" class="carousel slide project-carousel" data-bs-touch="false" data-bs-keyboard="false">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="card project">
+                                    <img src="assets/projects/StagePass.png" class="card-img-top" alt="StagePass screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">StagePass</h5>
+                                        <p class="text-muted mb-0"><span data-language="proj.year">Year</span> 2</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/eventapp.png" class="card-img-top" alt="EventApp screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">EventApp</h5>
+                                        <p class="text-muted mb-0">Erasmus</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/tastify.png" class="card-img-top" alt="Tastify screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Tastify</h5>
+                                        <p class="text-muted mb-0">Erasmus</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="card project">
+                                    <img src="assets/projects/jackedupjerseys.png" class="card-img-top" alt="JackedUpJerseys screenshot">
+                                    <div class="card-body">
+                                        <h5 class="card-title">JackedUpJerseys</h5>
+                                        <p class="text-muted mb-0"><span data-language="proj.year">Year</span> 2</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button id="projectPrev" class="btn btn-outline-primary rounded-circle me-2" aria-label="Previous project"><i class="bi bi-chevron-left"></i></button>
+                <button id="projectNext" class="btn btn-outline-primary rounded-circle" aria-label="Next project"><i class="bi bi-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h3 class="section-title" data-language="skills.title">Skills and Certificates</h3>
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <h5><i class="bi bi-code-slash accent"></i> <span data-language="skills.prog">Programming</span></h5>
+                            <span class="badge skill">Python</span>
+                            <span class="badge skill">JavaScript</span>
+                            <span class="badge skill">Java</span>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <h5><i class="bi bi-globe2 accent"></i> <span data-language="skills.web">Web Development</span></h5>
+                            <span class="badge skill">HTML</span>
+                            <span class="badge skill">CSS</span>
+                            <span class="badge skill">Bootstrap</span>
+                            <span class="badge skill">Django</span>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <h5><i class="bi bi-cpu accent"></i> <span data-language="skills.data">Data and AI</span></h5>
+                            <span class="badge skill">Machine Learning</span>
+                            <span class="badge skill" data-language="skills.statistics">Statistics</span>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <h5><i class="bi bi-translate accent"></i> <span data-language="skills.lang">Languages</span></h5>
+                            <span class="badge skill" data-language="skills.german">German</span>
+                            <span class="badge skill" data-language="skills.italian">Italian</span>
+                            <span class="badge skill" data-language="skills.english">English</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card facts">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-file-earmark-check accent"></i> <span data-language="skills.certificates">Certificates</span></h5>
+                            <ul class="list-unstyled mb-0">
+                                <li><i class="bi bi-award-fill accent"></i> <span data-language="skills.cert1">English Language Certificate CA1</span></li>
+                                <li><i class="bi bi-award-fill accent"></i> <span data-language="skills.cert2">Work Safety Certificate</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <div class="container">
+            <h3 class="section-title" data-language="hobbies.title">Hobbies</h3>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 hobby">
+                        <img src="assets/hobbies/volleyball.jpg" class="card-img-top" alt="Volleyball">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-dribbble accent"></i> Volleyball</h5>
+                            <p class="card-text" data-language="hobbies.volleyball.text">I enjoyed the Sport, but fell in love with it during my Erasmus in Lisbon. Met a lot of wonderful people, and built amazing friendships while palying Volleyball.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 hobby">
+                        <img src="assets/hobbies/esport.jpeg" class="card-img-top" alt="Esports">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-controller accent"></i> Esports</h5>
+                            <p class="card-text" data-language="hobbies.esports.text">Following Esports is a passion of mine. In the future I want to attend more Events. The two titles I mainly follow are League of Legends and Counter Strike</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 hobby">
+                        <img src="assets/hobbies/reading.jpeg" class="card-img-top" alt="Reading">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-book accent"></i> <span data-language="hobbies.reading">Reading</span></h5>
+                            <p class="card-text" data-language="hobbies.reading.text">I love reading books and losing myself in beautiful crafted worlds, mostly fantasy. My favourite Book is the Lies of Locke Lamora</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h3 class="section-title" data-language="contact.title">Contact Me</h3>
+            <p class="mb-4" data-language="contact.intro">If you wish to get into contact with me!</p>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card text-center contact-card mb-3">
+                        <div class="card-body">
+                            <i class="bi bi-envelope-fill accent"></i>
+                            <h6 class="mt-2">Email</h6>
+                            <p class="mb-0"><a href="mailto:x00216951@mytudublin.ie">x00216951@mytudublin.ie</a></p>
+                        </div>
+                    </div>
+                    <div class="card text-center contact-card">
+                        <div class="card-body">
+                            <i class="bi bi-telephone-fill accent"></i>
+                            <h6 class="mt-2" data-language="contact.phone">Phone</h6>
+                            <p class="mb-0"><a href="tel:+393408598533">+39 340 859 8533</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label" data-language="contact.name">Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label" data-language="contact.message">Message</label>
+                                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary"><i class="bi bi-send-fill"></i> <span data-language="contact.send">Send</span></button>
+                            </form>
+                            <div id="formSuccess" class="alert alert-success mt-3 d-none" data-language="contact.success">Thank you! Your message has been sent.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="social footer-social mb-2">
+            <a href="https://github.com/x00216951/" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="mailto:x00216951@mytudublin.ie" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+        <p>@ 2026 Dominik Zelger</p>
+    </footer>
+
+    <div class="modal fade" id="gradesTUD" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" data-language="edu.grades">TU Dublin - Grades</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-pills mb-3">
+                        <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tud-S1"><span data-language="grades.semester">Semester</span> 1</button></li>
+                        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tud-S2"><span data-language="grades.semester">Semester</span> 2</button></li>
+                        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tud-S3"><span data-language="grades.semester">Semester</span> 3</button></li>
+                        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tud-S4"><span data-language="grades.semester">Semester</span> 4</button></li>
+                        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tud-S5"><span data-language="grades.semester">Semester</span> 5</button></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="tud-S1">
+                            <table class="table table-striped">
+                                <thead><tr><th data-language="grades.module">Module</th><th data-language="grades.grade">Grade</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Computer Architecture</td><td>A1</td></tr>
+                                    <tr><td>Critical Skills Development</td><td>A1</td></tr>
+                                    <tr><td>Business and Information Sys</td><td>A1</td></tr>
+                                    <tr><td>Discrete Mathematics 1</td><td>A1</td></tr>
+                                    <tr><td>Software Development 1</td><td>A1</td></tr>
+                                    <tr><td>Visual Design and User Experience</td><td>A1</td></tr>
+                                </tbody>
+                                <tfoot><tr><th>GPA</th><th>4.0</th></tr></tfoot>
+                            </table>
+                        </div>
+                        <div class="tab-pane fade" id="tud-S2">
+                            <table class="table table-striped">
+                                <thead><tr><th data-language="grades.module">Module</th><th data-language="grades.grade">Grade</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Social Media Communications</td><td>A1</td></tr>
+                                    <tr><td>Software Development 2</td><td>A1</td></tr>
+                                    <tr><td>Statistics</td><td>A1</td></tr>
+                                    <tr><td>Object Oriented System Analysis</td><td>A1</td></tr>
+                                    <tr><td>Database Fundamentals</td><td>A1</td></tr>
+                                    <tr><td>Operating Systems Fundamentals</td><td>A1</td></tr>
+                                </tbody>
+                                <tfoot><tr><th>GPA</th><th>4.0</th></tr></tfoot>
+                            </table>
+                        </div>
+                        <div class="tab-pane fade" id="tud-S3">
+                            <table class="table table-striped">
+                                <thead><tr><th data-language="grades.module">Module</th><th data-language="grades.grade">Grade</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Advanced Database Technologies</td><td>A1</td></tr>
+                                    <tr><td>Discrete Mathematics 2</td><td>A1</td></tr>
+                                    <tr><td>Network Fundamentals</td><td>A1</td></tr>
+                                    <tr><td>Software Quality Assurance</td><td>B3</td></tr>
+                                    <tr><td>Software Development 3</td><td>A1</td></tr>
+                                    <tr><td>Client Side Web Development</td><td>A3</td></tr>
+                                </tbody>
+                                <tfoot><tr><th>GPA</th><th>3.67</th></tr></tfoot>
+                            </table>
+                        </div>
+                        <div class="tab-pane fade" id="tud-S4">
+                            <table class="table table-striped">
+                                <thead><tr><th data-language="grades.module">Module</th><th data-language="grades.grade">Grade</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Database Admin and Analysis</td><td>A2</td></tr>
+                                    <tr><td>Routing and Switching Essentials</td><td>A1</td></tr>
+                                    <tr><td>Management Science</td><td>A1</td></tr>
+                                    <tr><td>Project</td><td>A2</td></tr>
+                                    <tr><td>Software Development 4</td><td>A1</td></tr>
+                                    <tr><td>Information Security</td><td>A1</td></tr>
+                                </tbody>
+                                <tfoot><tr><th>GPA</th><th>3.8</th></tr></tfoot>
+                            </table>
+                        </div>
+                        <div class="tab-pane fade" id="tud-S5">
+                            <table class="table table-striped">
+                                <thead><tr><th data-language="grades.module">Module</th><th data-language="grades.grade">Grade</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Operating Systems</td><td>A1</td></tr>
+                                    <tr><td>AI: Theory to Practice</td><td>A2</td></tr>
+                                    <tr><td>Digital Transformation</td><td>A1</td></tr>
+                                    <tr><td>Server-side Web Development</td><td>B3</td></tr>
+                                    <tr><td>Big Data Technologies</td><td>A1</td></tr>
+                                </tbody>
+                                <tfoot><tr><th>GPA</th><th>3.7</th></tr></tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Grades modal: NOVA IMS -->
+    <div class="modal fade" id="gradesNOVA" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">NOVA IMS - <span data-language="edu.grades">Grades</span> (<span data-language="edu.nova.dates">Spring 2026</span>)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted" data-language="edu.nova.scale">Portuguese grading scale: 0 - 20</p>
+                    <table class="table table-striped">
+                        <thead><tr><th data-language="grades.module">Module</th><th data-language="grades.grade">Grade</th></tr></thead>
+                        <tbody>
+                            <tr><td>Mobile App Development</td><td>17</td></tr>
+                            <tr><td>Applied Cybersecurity</td><td>18.81</td></tr>
+                            <tr><td>Machine Learning</td><td>15</td></tr>
+                            <tr><td>Smart and Sustainable Cities</td><td>12.82</td></tr>
+                            <tr><td>Human Computer Interaction</td><td>17</td></tr>
+                            <tr><td>Forecasting Methods</td><td>13</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
